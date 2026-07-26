@@ -1,70 +1,148 @@
-# Getting Started with Create React App
+# React Counter & Form Handling
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React application developed as a demo assignment to demonstrate **Counter Functionality**, **Form Handling**, **React Hooks**, and **State Management**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Modern Glassmorphism UI
+- Responsive Design
+- Dark / Light Mode
+- Counter
+  - Increase
+  - Decrease
+  - Reset
+  - Counter Status
+- User Form
+- Form Validation
+- Success Notifications
+- Reset Confirmation Modal
+- Submitted Data Preview
+- React Icons
+- React Toastify Notifications
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies Used
 
-### `npm test`
+- React.js
+- JavaScript (ES6)
+- CSS3
+- React Icons
+- React Toastify
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Clone the repository:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone <your-repository-link>
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Navigate to the project folder:
 
-### `npm run eject`
+```bash
+cd counter-form-app
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Install dependencies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Install additional packages:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm install react-icons react-toastify
+```
 
-## Learn More
+Run the application:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm start
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The application will open at:
 
-### Code Splitting
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+counter-form-app/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── ThemeToggle.jsx
+│   │   ├── Counter.jsx
+│   │   ├── UserForm.jsx
+│   │   ├── ConfirmModal.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── App.js
+│   ├── App.css
+│   ├── index.css
+│   └── index.js
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## How to Use
 
-### Advanced Configuration
+### Counter
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Click **Increase** to increment the counter.
+- Click **Decrease** to decrement the counter.
+- Click **Reset** to reset the counter after confirmation.
 
-### Deployment
+### User Form
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Enter your Full Name.
+- Enter your Email Address.
+- Enter your Phone Number.
+- Write a Message.
+- Click **Submit**.
+- Submitted information will be displayed below the form.
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Learning Outcomes
+
+This project helped in understanding:
+
+- React Functional Components
+- React Hooks (`useState`)
+- State Management
+- Event Handling
+- Controlled Components
+- Form Validation
+- Conditional Rendering
+- Component-Based Architecture
+- Responsive UI Design
+
+---
+
+## Author
+
+**Anum Sanaullah**
+
+BS Software Engineering
+
+Frontend Developer Intern
+
+2026
